@@ -1,15 +1,15 @@
-
 {
   "name": "Pro Site",
   "short_name": "Pro Site",
+  "description": "Pro Site - Web Development",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2196F3",
+  "background_color": "#06142B",
+  "theme_color": "#06142B",
   "icons": [
     {
-      "src": "./imgs/pro-site-icon-192-1.png",
+      "src": "./imgs/pro-site-icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
