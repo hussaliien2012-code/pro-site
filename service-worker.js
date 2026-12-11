@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "pro-site-v3";
+const CACHE_NAME = "pro-site-v4";
 
 const FILES_TO_CACHE = [
   "./",
